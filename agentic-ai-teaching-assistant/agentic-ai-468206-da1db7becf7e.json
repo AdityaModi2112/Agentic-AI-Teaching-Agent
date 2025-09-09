@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "agentic-ai-468206",
+  "private_key_id": "da1db7becf7e5aeecbcbd87ff513c2d4573007b4",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQC57xPsnkd+KgMU\n5eud4/IFAVkuSSby6atuCJFuaMo+mHHc68PhUAYzKV5cjpK4LFZ/pELWFczoZeST\npAgmEqLC78+FKR59AWYzGJe4mOjr9+YUoxhfoBOH7PP3y5eUUf34z7Z/rtd6NR1u\nTvOOjSGiZGbytzKybgJOIQQZJtQiIBPt/8nAdttWAiRreRReoIWlRlskjvSOWDm8\nkgY+LSe/2YSTG1HuIk2gS2uB8cNWq2RreajXIAHXxXy/ITdHlo2SpJmGu5yV9+m6\nqpI2IvomvcDRoBPtozdafgZ4061Vh4f1kN0fY2tOk0Z/2fg26JyeLUyE+Hgma1Uz\nAdXU/7sFAgMBAAECggEABx09oQGFtkSDataznyO0Oa/4Gn7cNudXyBrF/RhqLp7K\nHTFx2f/kG4EzIK2oMampTfJ6HTNnLE2Obf4U0rzGo1imKHqZivUVVOdVZ3qFpQEO\npGOrgH3WlCOYn8wCMCplTOfJBusoyFQFHNiiqzsSr6I8VH/2eGB1sElv8koWS/o8\ns9GibjSBJIHGthGUdUycLnscw+yrn2KGTIUy9NWc0a+/kxTO+kWG2RPC76GxE2vC\nXDwRS47eT+IbgLlkDNLI09gkvGgWERC1PfJBo9l6eut57APGSmMrVby9/Gzpm5tG\n3GcqlobvbWIKXX5YDCoeptd5PIAucQYWbXVQqgM7GQKBgQDdJywlnxuZwEAQOP1r\nUCihK6lYQWeLb6ubZayN5jqeoRDo1Q8DORfv5+63gtiKaCMwtIrznEbV1qF4rN82\nUzQLOKIS3zWcy8D218cyGW8KeDEWHoPgZIniAg9dthHIR+0hBaeahFHRmUVed3sN\nskS/L6Sswnay2yuOOxSZIhTNfQKBgQDXOz5M0SDtV6CfPjgf+FVR4Y3GUYdWMYU8\nRMIu6WKSlYiHTsO5RdaRje6zDfcT2C69/x4gN1ogD0nVwasabginf9QrNdsCVc/o\nhFGU5iYmclid7BlaqYIbPXSeAdWEqTEq1IOfJduxYLEWWks+FARz4gCHmd3JFZkC\nVnrosja6KQKBgCr77Ca70B+IMGt2yDrNb7gzxkxzGe8OG2quzmUeNJKUd7bpgmt7\n810b1VgxxGjSaNSUotVKsLHrb6MG5rOmZF0x+r50R/Vb3PudYQgpzV1ZkyDbeYJp\nyCr3f4kVVEt7P2nFsZfk1ApLIiKEUpSM67PFTNqPSYbl9odEkHJbH3P5AoGBAMoi\nZH8mRMNCcaI8f99ejVqJ92lSdkT32wZgGPKP0ziRYRiaW2yr7zjh0FSu/+XOOQ/N\nAhEFiwni8dfju/rlbhFJFwzB1n6Z8tmPM0Mg5qFi8GDYNHOWEI/epqAiXtHpSDjO\nPxL/LhWnFolEobeaexgOH6s6UTWhqAKvD11sycMJAoGBAJZtwBJvavonwVulbhQY\nH/AfP9OmCmbh7S43D9KA6aeN92/eqnLBjigxJ+4c9YBCD7wnTXB+yRUfCnurkH/F\nn2VFx9Aq+32SRL15b/ND4a4KcXA0aSvFPjrqNp7KBhq/YP61/0Adz0aGMnokFSCL\nNukByM2VRHz7n/A0GEkdIlkn\n-----END PRIVATE KEY-----\n",
+  "client_email": "youtube-api-accessor@agentic-ai-468206.iam.gserviceaccount.com",
+  "client_id": "101468706594138190833",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/youtube-api-accessor%40agentic-ai-468206.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
